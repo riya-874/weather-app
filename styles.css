@@ -1,0 +1,86 @@
+    body {
+        height: 100vh;
+        margin: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: "Poppins", sans-serif;
+        background: linear-gradient(to right, #f2efe4, #e3dcc2);
+        transition: background 0.6s ease;
+    }
+
+    form {
+        background-color: beige;
+        padding: 30px 40px;
+        border-radius: 15px;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+        text-align: center;
+        width: 320px;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    form:hover {
+        transform: scale(1.03);
+        box-shadow: 0 6px 25px rgba(0, 0, 0, 0.15);
+    }
+
+    h1 {
+        margin-bottom: 20px;
+        color: #333;
+    }
+
+    input[type="text"] {
+        width: 90%;
+        padding: 10px;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        font-size: 16px;
+        outline: none;
+        margin-bottom: 15px;
+        transition: 0.3s;
+    }
+
+    input[type="text"]:focus {
+        border-color: #a67c52;
+        box-shadow: 0 0 5px rgba(166, 124, 82, 0.4);
+    }
+
+    button {
+        display: block;
+        width: 100%;
+        padding: 10px;
+        background-color: #a67c52;
+        color: white;
+        border: none;
+        border-radius: 8px;
+        font-size: 16px;
+        cursor: pointer;
+        transition: background-color 0.3s ease, transform 0.2s;
+    }
+
+    button:hover {
+        background-color: #8b5e34;
+        transform: scale(1.05);
+    }
+
+    #result {
+        margin-top: 20px;
+        font-size: 16px;
+        color: #444;
+    }
+
+    #result img {
+        width: 80px;
+        height: 80px;
+    }
+
+    .temp {
+        font-size: 24px;
+        font-weight: 600;
+        margin: 10px 0;
+    }
+
+    .desc {
+        text-transform: capitalize;
+        color: #555;
+    }
